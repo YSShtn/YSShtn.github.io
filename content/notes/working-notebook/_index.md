@@ -29,9 +29,10 @@ sections:
           <article>
             <time datetime="2026-10-14">2026.10.14</time>
             <div>
-              <h3><a href="/notes/first-moment-obstructions/">First Moment Obstructions in Extremal, Probabilistic and Additive Combinatorics</a></h3>
-              <p>Lecture notes on thresholds, the Park–Pham theorem, spread measures, and random Cayley graphs. Based on Huy Tuan Pham's IMS–NUS lectures, prepared from handwritten lecture notes taken by Ying-Sien Wu.</p>
-              <nav aria-label="Links for First Moment Obstructions">
+              <h3><a href="/notes/first-moment-obstructions/">Thresholds and Spread: First Moment Methods, Sunflowers and Beyond</a></h3>
+              <p>Lecture notes on thresholds, the Park–Pham theorem, spread measures, sunflowers, monotone circuits, robust thresholds, and random Cayley graphs. Based on Huy Tuan Pham's IMS–NUS lectures (from handwritten notes taken by Ying-Sien Wu) and Shachar Lovett's PCMI mini-course.</p>
+              <p><em>Organised with AI assistance (Claude, GPT), then revised by hand; revision currently covers Chapters 1–5.</em></p>
+              <nav aria-label="Links for Thresholds and Spread">
                 <a href="/notes/first-moment-obstructions/">About the notes ↗</a>
                 <a href="/uploads/first-moment-obstructions.pdf">PDF ↓</a>
                 <a href="https://github.com/YSShtn/first-moment-obstructions">LaTeX source ↗</a>

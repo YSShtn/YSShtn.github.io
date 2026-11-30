@@ -74,9 +74,9 @@ sections:
               <article>
                 <time datetime="2026-10-14">2026.10.14</time>
                 <div>
-                  <h3>First Moment Obstructions in Extremal, Probabilistic and Additive Combinatorics</h3>
-                  <p>Lecture notes based on Huy Tuan Pham's IMS–NUS lectures, prepared from handwritten lecture notes taken by Ying-Sien Wu.</p>
-                  <nav aria-label="Links for First Moment Obstructions">
+                  <h3>Thresholds and Spread: First Moment Methods, Sunflowers and Beyond</h3>
+                  <p>Lecture notes based on Huy Tuan Pham's IMS–NUS lectures (from handwritten notes taken by Ying-Sien Wu) and Shachar Lovett's PCMI mini-course. Organised with AI assistance, then revised by hand; revision currently covers Chapters 1–5.</p>
+                  <nav aria-label="Links for Thresholds and Spread">
                     <a href="/uploads/first-moment-obstructions.pdf">PDF ↓</a>
                   </nav>
                 </div>

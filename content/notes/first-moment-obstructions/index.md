@@ -1,8 +1,8 @@
 ---
-title: "First Moment Obstructions in Extremal, Probabilistic and Additive Combinatorics"
+title: "Thresholds and Spread: First Moment Methods, Sunflowers and Beyond"
 date: 2026-10-14
 type: landing
-summary: "Lecture notes based on Huy Tuan Pham's IMS–NUS lectures, covering expectation thresholds, the Park–Pham theorem, spread measures, and random Cayley graphs."
+summary: "Lecture notes based on lectures by Huy Tuan Pham (IMS–NUS) and Shachar Lovett (PCMI), covering expectation thresholds, the Park–Pham theorem, spread measures, sunflowers, monotone circuits, robust thresholds, and random Cayley graphs."
 
 sections:
   - block: markdown
@@ -11,8 +11,8 @@ sections:
         <header class="tcs-page-head not-prose">
           <div class="tcs-page-head-copy">
             <span class="tcs-section-kicker">Lecture notes · October 2026</span>
-            <h1>First Moment Obstructions in Extremal, Probabilistic and Additive Combinatorics</h1>
-            <p>How good is the first moment method at predicting thresholds of random structures?</p>
+            <h1>Thresholds and Spread</h1>
+            <p>First moment methods, sunflowers and beyond: when does a random set contain a given structure, and why is the answer governed by first moment computations over covers?</p>
             <nav class="tcs-page-toc" aria-label="Downloads and source">
               <a href="/notes/working-notebook/">Back to Working notebook</a>
               <a href="/uploads/first-moment-obstructions.pdf">Read the notes (PDF) ↓</a>
@@ -28,17 +28,23 @@ sections:
     content:
       title: "About the notes"
       text: |-
-        These notes are based on Huy Tuan Pham's lecture series at *Innovations and Challenges in Extremal Combinatorics*, held at the Institute for Mathematical Sciences, National University of Singapore, in July 2026.
+        These notes are an introduction to thresholds of random structures, centred on the Kahn–Kalai conjecture, now the Park–Pham theorem: the threshold for a random set to contain a given structure is determined, up to a logarithmic factor, by first moment computations over covers. They give a complete proof of the theorem and explain how it is applied through spread measures.
 
-        I prepared and expanded the text from handwritten lecture notes taken by **Ying-Sien Wu**, together with photographs of the board. The notes follow the lectures' narrative, fill in sketched arguments, and include connecting remarks, figures, and bibliographic notes.
+        The notes draw on two lecture series:
 
-        The eight chapters are organised in three parts:
+        - Huy Tuan Pham's lectures at *Innovations and Challenges in Extremal Combinatorics*, Institute for Mathematical Sciences, National University of Singapore, July 2026, written up from handwritten notes by **Ying-Sien Wu** and photographs of the board;
+        - Shachar Lovett's PCMI mini-course *From sunflowers to thresholds*, July 2025, which is the basis of the chapters on sunflowers and monotone circuits.
+
+        The nine chapters are organised in four parts:
 
         - **The first moment method and thresholds:** first and second moments, covers, first moment obstructions, and the expectation threshold.
-        - **The Kahn–Kalai theorem and spread:** the Park–Pham theorem, fractional covers and LP duality, spread measures, sunflowers, and smoother spread conditions.
-        - **Beyond the complete graph:** robust thresholds for spanning structures and first moment obstructions for independent sets in sparse random Cayley graphs.
+        - **The Kahn–Kalai theorem and spread:** the Park–Pham theorem, fractional covers and LP duality, spread measures, and smoother spread for powers of Hamilton cycles.
+        - **Sunflowers and monotone circuits:** the sunflower problem via spread families, robust sunflowers, and monotone circuit lower bounds for clique detection.
+        - **Beyond the complete graph:** robust thresholds in dense host graphs, and first moment obstructions for independent sets in random Cayley graphs.
 
         The prerequisites are discrete probability and elementary graph theory. An appendix collects the probabilistic and analytic tools used in the text.
+
+        **How the notes were prepared.** The material was organised and drafted with the help of AI tools (Claude and GPT), and I am revising the text by hand. The manual revision currently covers Chapters 1–5; later chapters have not yet been fully revised. The notes have not been reviewed by the lecturers, and the cited papers remain the authoritative sources.
 
         [Read the PDF](/uploads/first-moment-obstructions.pdf) · [Browse the LaTeX project](https://github.com/YSShtn/first-moment-obstructions) · [Back to Working notebook](/notes/working-notebook/)
     design:

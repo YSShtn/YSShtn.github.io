@@ -61,7 +61,7 @@ education:
     date_start: 2025-01-01
     date_end: 2026-08-01
     summary: |
-      Advisor: Prof. Shang-En Huang
+      Advisor: Prof. Shang-En Huang · Cumulative GPA: 4.08/4.3
   - area: B.S. in Computer Science and Information Engineering
     institution: National Taiwan University
     icon: ""
@@ -79,14 +79,14 @@ work:
     date_end: ''
     summary: |2-
       Streaming graph algorithms and communication complexity, supervised by Prof. Meng-Tsung Tsai.
-  - position: Founder and Organizer
+  - position: Co-founder and Organizer
     company_name: NTU TCS Study Group
     company_url: 'https://sites.google.com/view/ntu-tcs-study-group/home'
     icon: ''
     date_start: 2025-09-01
     date_end: ''
     summary: |
-      Co-organized with Peng-Ting Lin, Ben Cheung, Shang-En Huang, and Po-Yu Chou.
+      Co-founded with Peng-Ting Lin, Ben Cheung, Shang-En Huang, and Po-Yu Chou.
   - position: Teaching Assistant — Graph Theory with Applications
     company_name: National Taiwan University
     company_url: 'https://www.ntu.edu.tw/'
@@ -94,14 +94,14 @@ work:
     date_start: 2026-02-01
     date_end: 2026-06-30
     summary: ''
-  - position: Research Intern, Streaming Algorithms
+  - position: Summer Research Intern / Graduate Student Researcher
     company_name: Institute of Information Science, Academia Sinica
     company_url: 'https://www.iis.sinica.edu.tw/en/'
     icon: ''
-    date_start: 2025-06-01
-    date_end: 2025-08-31
+    date_start: 2025-07-01
+    date_end: 2026-08-31
     summary: |
-      Research on streaming graph algorithms and communication complexity.
+      Streaming graph algorithms and communication complexity, supervised by Prof. Meng-Tsung Tsai.
   - position: Graduate Student Participant
     company_name: IAS/PCMI
     company_url: 'https://www.ias.edu/pcmi/pcmi-2025-graduate-summer-school'
@@ -130,9 +130,9 @@ languages:
   - name: Mandarin
     level: Native
   - name: English
-    level: Working proficiency
+    level: IELTS 7.5/9.0 (2026)
   - name: Japanese
-    level: Basic conversational
+    level: JLPT N2 (2026)
 
 
 # Awards.

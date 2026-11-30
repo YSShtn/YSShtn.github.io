@@ -12,8 +12,8 @@ sections:
             <h1>Research Interests and Projects</h1>
             <p>I have included some context for my recent work as well as a broader set of questions that I would be interested in discussing or pursuing.</p>
             <nav class="tcs-page-toc" aria-label="On this page">
-              <a href="#projects">Current projects</a>
-              <a href="#interests">Beyond current projects</a>
+              <a href="#projects">Past projects</a>
+              <a href="#interests">Future directions</a>
               <a href="#collaborations">Collaborative work</a>
             </nav>
           </div>
@@ -34,11 +34,11 @@ sections:
   - block: markdown
     id: projects
     content:
-      title: "Current and recent projects"
+      title: "Past projects"
       text: |-
         <div class="tcs-work-index">
           <article>
-            <div class="tcs-work-meta"><span>2026</span><span>Preprint</span><span>Graph streams</span></div>
+            <div class="tcs-work-meta"><span>2026</span><span>Under review</span><span>Graph streams</span></div>
             <div class="tcs-work-entry">
               <h3>Space Complexity Dichotomies for Subgraph Finding Problems in the Streaming Model</h3>
               <p class="tcs-work-authors"><strong>Yu-Sheng Shih</strong>, Meng-Tsung Tsai, Yen-Chu Tsai, and Ying-Sian Wu</p>
@@ -49,7 +49,7 @@ sections:
                   <div class="tcs-work-detail-text">
                     <h4>Finding small subgraphs with limited memory</h4>
                     <p>In the graph streaming model, edges arrive one at a time, while the algorithm is allowed far less space than would be needed to store the whole graph. Even for the basic task of deciding whether a fixed pattern occurs, the amount of memory needed depends strongly on the pattern and on how the stream is represented.</p>
-                    <p>My recent work studies subgraph and induced-subgraph finding in undirected and oriented graph streams, using both streaming algorithms and reductions from communication complexity.</p>
+                    <p>This work classifies the space complexity of subgraph and induced-subgraph finding in undirected and oriented graph streams, using both streaming algorithms and reductions from communication complexity.</p>
                   </div>
                   <figure class="tcs-project-visual tcs-project-visual--stream">
                     <svg viewBox="0 0 360 230" role="img" aria-labelledby="stream-diagram-title">
@@ -91,7 +91,7 @@ sections:
             </div>
           </article>
           <article>
-            <div class="tcs-work-meta"><span>2026</span><span>Master's thesis</span><span>Graph coloring</span></div>
+            <div class="tcs-work-meta"><span>2026</span><span>Master's thesis · Completed</span><span>Graph coloring</span></div>
             <div class="tcs-work-entry">
               <h3>SDP-Based Reductions for Coloring 3-Colorable Graphs via Short Odd-Cycle Elimination</h3>
               <p class="tcs-work-authors"><strong>Yu-Sheng Shih</strong> · advised by Shang-En Huang</p>
@@ -100,8 +100,8 @@ sections:
                 <div class="tcs-work-detail">
                   <div class="tcs-work-detail-text">
                     <h4>Removing short odd cycles before coloring</h4>
-                    <p>Coloring a 3-colorable graph becomes more structured when short odd cycles are absent. My master's thesis asks how much of the graph can be retained while removing triangles and 5-cycles, so that the coloring problem can be passed to an instance with larger odd girth.</p>
-                    <p>I study this through SDP-based reductions that produce a large induced subgraph satisfying these restrictions.</p>
+                    <p>Coloring a 3-colorable graph becomes more structured when short odd cycles are absent. My master's thesis asked how much of the graph can be retained while removing triangles and 5-cycles, so that the coloring problem can be passed to an instance with larger odd girth.</p>
+                    <p>I studied this through SDP-based reductions: a strengthened SDP extracts a large induced subgraph that contains neither triangles nor 5-cycles and has a lower maximum degree.</p>
                   </div>
                   <figure class="tcs-project-visual tcs-project-visual--coloring">
                     <svg viewBox="0 0 360 230" role="img" aria-labelledby="coloring-diagram-title">
@@ -147,7 +147,7 @@ sections:
   - block: markdown
     id: interests
     content:
-      title: "Beyond current projects"
+      title: "Future directions"
       text: |-
         <div class="tcs-broader-interests">
           <p class="tcs-interests-intro">Some topics I have taken a bite of and would like to study further. I have not worked on them seriously yet, but they may make nice future directions.</p>
