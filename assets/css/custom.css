@@ -1443,7 +1443,8 @@ button:focus-visible {
 .hbb-section.tcs-band--cats {
   min-height: clamp(30rem, 41.67vw, 44rem);
   background-color: #10121a;
-  background-image: url("/media/cats/cats-wide.webp");
+  /* Backup: the previous cat poster is kept at /media/cats/cats-wide.webp. */
+  background-image: url("/media/naiwa/naiwa-wide.webp");
   background-position: center;
 }
 
@@ -1482,7 +1483,8 @@ button:focus-visible {
   .hbb-section.tcs-band--cats {
     min-height: 175vw;
     margin-bottom: 3.5rem;
-    background-image: url("/media/cats/cats-tall.webp");
+    /* Backup: /media/cats/cats-tall.webp */
+    background-image: url("/media/naiwa/naiwa-tall.webp");
   }
 
   .tcs-band--cats .tcs-page-head h1 {
@@ -2370,6 +2372,22 @@ button:focus-visible {
 .tcs-concert-item > div > span {
   color: var(--tcs-muted);
   font-size: 0.82rem;
+}
+
+/* A concert I have tickets for but have not attended yet. */
+.tcs-concert-soon {
+  align-self: flex-start;
+  margin-top: 0.15rem;
+  padding: 0.1rem 0.5rem;
+  border: 1px solid var(--tcs-accent);
+  border-radius: 999px;
+  color: var(--tcs-accent);
+  font-family: var(--tcs-mono);
+  font-size: 0.68rem;
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
 }
 
 .page-footer {

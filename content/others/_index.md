@@ -13,7 +13,7 @@ sections:
             <p>Recent thoughts, short notes, personal records, or anything that does not quite fit into the other pages.</p>
           </div>
         </header>
-        <p class="tcs-band-credit">2025 貓界頂流：Huh 貓、旋轉貓、啊呃貓、質問貓、委屈貓、Happy 貓、聽泉貓、Pop 貓、嚴肅貓、老吳貓、吃飯貓 · 畫面取自 <a href="https://www.facebook.com/watch/?v=652929127632571">Queena Cat 的影片</a></p>
+        <p class="tcs-band-credit">奶蛙表情包 · 圖片取自 <a href="https://naiwahub.com/zh">奶蛙 Hub</a></p>
     design:
       columns: '1'
       css_class: tcs-page-hero tcs-band tcs-band--cats

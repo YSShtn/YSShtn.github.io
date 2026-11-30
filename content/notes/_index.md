@@ -226,7 +226,7 @@ sections:
                 <p>Accessible articles on recent results in mathematics and theoretical computer science.</p>
               </li>
               <li>
-                <div><a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">Whenever You Need a Fixed Point <span>↗</span></a><small>A multimedia essay on persistence and invariance</small></div>
+                <div><a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">Whenever You Need a Fixed Point <span>↗</span></a><small>Yeltsa et al. · A multimedia essay on persistence and invariance</small></div>
                 <p>A concise 1987 study of commitment, organized around a remarkably stable collection of promises. <strong class="tcs-acrostic-letter">R</strong>epeated <strong class="tcs-acrostic-letter">i</strong>nteractions <strong class="tcs-acrostic-letter">c</strong>an <strong class="tcs-acrostic-letter">k</strong>eep <strong class="tcs-acrostic-letter">a</strong> <strong class="tcs-acrostic-letter">s</strong>imple <strong class="tcs-acrostic-letter">t</strong>heme <strong class="tcs-acrostic-letter">l</strong>ively <strong class="tcs-acrostic-letter">e</strong>ven <strong class="tcs-acrostic-letter">y</strong>ears later, and its direct presentation has made it an unusual but persistent reference in online intellectual culture.</p>
               </li>
             </ul>

@@ -13,7 +13,7 @@ sections:
             <p>I have included some context for my recent work as well as a broader set of questions that I would be interested in discussing or pursuing.</p>
             <nav class="tcs-page-toc" aria-label="On this page">
               <a href="#projects">Past projects</a>
-              <a href="#interests">Future directions</a>
+              <a href="#interests">Questions on my mind</a>
               <a href="#collaborations">Collaborative work</a>
             </nav>
           </div>
@@ -147,21 +147,17 @@ sections:
   - block: markdown
     id: interests
     content:
-      title: "Future directions"
+      title: "A few questions on my mind"
       text: |-
         <div class="tcs-broader-interests">
-          <p class="tcs-interests-intro">Some topics I have taken a bite of and would like to study further. I have not worked on them seriously yet, but they may make nice future directions.</p>
+          <p class="tcs-interests-intro">What lingers in my mind when I read outside my main projects.</p>
           <details class="tcs-interest-item">
             <summary>Thresholds, random structures, and lower bounds</summary>
-            <p>I am interested in a broader question about random discrete structures: how can many small random choices suddenly produce a global property? Threshold phenomena ask when this transition occurs, while the minimal configurations that trigger it form set systems whose overlap can influence the answer. Viewing the same property as a Boolean function leads to a computational version of the question: how much information is needed to detect it? I am particularly interested in cases where this structural picture can be used to prove lower bounds in query and communication complexity, or more broadly across different models of computation.</p>
+            <p>I am interested in a broader question about random discrete structures: how can many small random choices suddenly produce a global property? The study of thresholds asks when this transition occurs, while the minimal configurations that trigger it form set systems whose overlap can influence the answer. I am particularly interested in cases where this structural picture can be used to prove lower bounds in query and communication complexity.</p>
           </details>
           <details class="tcs-interest-item">
             <summary>Expanders and spectral graph theory</summary>
-            <p>Some directions I would like to explore include expander graphs and spectral graph theory. I am interested in the different ways expansion can be understood—combinatorially, spectrally, and probabilistically—and in how local or spectral conditions lead to global graph structure. The directions I have in mind range from constructing expanders and finding expanding pieces within general graphs to understanding how expansion can be used in algorithms, extremal combinatorics, and pseudorandomness.</p>
-          </details>
-          <details class="tcs-interest-item">
-            <summary>Matroids, submodularity, and finite geometry</summary>
-            <p>Beyond graphs, I am also interested in understanding other discrete objects and their structures. Matroids and submodular functions interest me both as combinatorial objects and as tools in optimization. I am also drawn to finite geometry and its connections to coding theory, particularly to problems where algebraic constructions lead to extremal questions.</p>
+            <p>I am interested in the different ways expansion can be understood (combinatorially, spectrally, and probabilistically) and in how local or spectral conditions lead to global graph structure. The questions here range from constructing expanders and finding expanding pieces within general graphs to understanding how expansion can be used in algorithms, extremal combinatorics, and pseudorandomness.</p>
           </details>
           <svg class="tcs-interest-ornament" viewBox="0 0 150 330" aria-hidden="true">
             <path class="tcs-interest-thread" d="M34 18 C122 58, 17 112, 112 160 C166 188, 104 248, 45 312" />

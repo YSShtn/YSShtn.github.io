@@ -146,6 +146,18 @@ sections:
               <span>Taoyuan, Taiwan</span>
             </div>
           </article>
+          <article class="tcs-concert-item tcs-concert-item--upcoming">
+            <a class="tcs-concert-art" href="https://www.yoasobi-music.jp/special/superplanet/" aria-label="View the official artwork source for YOASOBI 超惑星 SUPER PLANET tour">
+              <img src="/media/concerts/yoasobi-2027.webp" alt="Official promotional artwork for YOASOBI 11-CITY ASIA-OCEANIA TOUR 2026-2027 超惑星" loading="lazy" decoding="async">
+              <span>Official ↗</span>
+            </a>
+            <time datetime="2027-01-09">2027.01.09</time>
+            <div>
+              <strong>YOASOBI ASIA 10-CITY DOME &amp; STADIUM TOUR 2026-2027 超惑星“SUPER PLANET” IN TAIPEI</strong>
+              <span>Taipei, Taiwan</span>
+              <em class="tcs-concert-soon">Coming soon</em>
+            </div>
+          </article>
         </div>
     design:
       columns: '1'
