@@ -101,6 +101,19 @@ sections:
             <div class="tcs-talk-list">
               <article>
                 <div class="tcs-talk-meta">
+                  <time datetime="2026-11-04">2026.11.04</time>
+                  <span class="tcs-talk-kind">Reading group</span>
+                </div>
+                <div>
+                  <h3>Randomness Extractors</h3>
+                  <p>Handout for the Fall 2026 TCS reading group session on 11/4, following Sections 6.1–6.2 of Salil Vadhan's <em>Pseudorandomness</em>: weak sources and min-entropy, seeded and strong extractors, and the Leftover Hash Lemma.</p>
+                  <nav aria-label="Links for Randomness Extractors">
+                    <a href="/uploads/randomness-extractors.pdf">Handout ↓</a>
+                  </nav>
+                </div>
+              </article>
+              <article>
+                <div class="tcs-talk-meta">
                   <time datetime="2026-06-01">2026.06.01</time>
                   <span class="tcs-talk-kind">Reading group</span>
                 </div>
