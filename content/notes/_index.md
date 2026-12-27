@@ -75,8 +75,9 @@ sections:
                 <time datetime="2026-10-14">2026.10.14</time>
                 <div>
                   <h3>Thresholds and Spread: First Moment Methods, Sunflowers and Beyond</h3>
-                  <p>Lecture notes based on Huy Tuan Pham's IMS–NUS lectures (from handwritten notes taken by Ying-Sien Wu) and Shachar Lovett's PCMI mini-course. Organised with AI assistance, then revised by hand; revision currently covers Chapters 1–5.</p>
+                  <p>Lecture notes based on Huy Tuan Pham's IMS–NUS lectures (from handwritten notes taken by Ying-Sien Wu) and Shachar Lovett's PCMI mini-course. Organised with AI assistance; I revised Chapters 1–5 by hand, and the December 2026 revision was again AI-assisted.</p>
                   <nav aria-label="Links for Thresholds and Spread">
+                    <a href="/notes/first-moment-obstructions/">About the notes →</a>
                     <a href="/uploads/first-moment-obstructions.pdf">PDF ↓</a>
                   </nav>
                 </div>
@@ -85,7 +86,7 @@ sections:
                 <time datetime="2026-10-14">2026.10.14</time>
                 <div>
                   <h3>Communication Complexity</h3>
-                  <p>Lecture notes adapted from my notes for Hsueh-I Lu's <em>Communication Complexity</em> course at National Taiwan University, Spring 2026.</p>
+                  <p>Lecture notes adapted from my notes for Hsueh-I Lu's <em>Communication Complexity</em> course at National Taiwan University, Spring 2026. Rewritten and expanded with AI assistance; revised December 2026.</p>
                   <nav aria-label="Links for Communication Complexity">
                     <a href="/uploads/communication-complexity.pdf">PDF ↓</a>
                   </nav>

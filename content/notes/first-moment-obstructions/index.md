@@ -1,6 +1,7 @@
 ---
 title: "Thresholds and Spread: First Moment Methods, Sunflowers and Beyond"
 date: 2026-10-14
+lastmod: 2026-12-23
 type: landing
 summary: "Lecture notes based on lectures by Huy Tuan Pham (IMS–NUS) and Shachar Lovett (PCMI), covering expectation thresholds, the Park–Pham theorem, spread measures, sunflowers, monotone circuits, robust thresholds, and random Cayley graphs."
 
@@ -10,13 +11,12 @@ sections:
       text: |-
         <header class="tcs-page-head not-prose">
           <div class="tcs-page-head-copy">
-            <span class="tcs-section-kicker">Lecture notes · October 2026</span>
+            <span class="tcs-section-kicker">Lecture notes · October 2026, revised December 2026</span>
             <h1>Thresholds and Spread</h1>
             <p>First moment methods, sunflowers and beyond: when does a random set contain a given structure, and why is the answer governed by first moment computations over covers?</p>
             <nav class="tcs-page-toc" aria-label="Downloads and source">
               <a href="/notes/working-notebook/">Back to Working notebook</a>
               <a href="/uploads/first-moment-obstructions.pdf">Read the notes (PDF) ↓</a>
-              <a href="https://github.com/YSShtn/first-moment-obstructions">LaTeX source on GitHub ↗</a>
             </nav>
           </div>
         </header>
@@ -42,11 +42,11 @@ sections:
         - **Sunflowers and monotone circuits:** the sunflower problem via spread families, robust sunflowers, and monotone circuit lower bounds for clique detection.
         - **Beyond the complete graph:** robust thresholds in dense host graphs, and first moment obstructions for independent sets in random Cayley graphs.
 
-        The prerequisites are discrete probability and elementary graph theory. An appendix collects the probabilistic and analytic tools used in the text.
+        The prerequisites are discrete probability and elementary graph theory. Appendix A collects the probabilistic and analytic tools used in the text, and Appendix B covers further results off the main line: the second Kahn–Kalai conjecture for copies of a graph, and algebraic proofs of sunflower bounds. Several recent results are taken from 2026 preprints; they are identified as preprints where they appear, and the main line does not depend on them.
 
-        **How the notes were prepared.** The material was organised and drafted with the help of AI tools (Claude and GPT), and I am revising the text by hand. The manual revision currently covers Chapters 1–5; later chapters have not yet been fully revised. The notes have not been reviewed by the lecturers, and the cited papers remain the authoritative sources.
+        **How the notes were prepared.** The material was organised and drafted with the help of AI tools (Claude and GPT). I then revised Chapters 1–5 by hand; later chapters have not yet been fully revised by hand. The December 2026 revision, which reworks the exposition and adds recent results, Appendix B and new figures, was made with further AI assistance (Claude, Codex and Gemini), as described in the preface. The notes have not been reviewed by the lecturers, and the cited papers remain the authoritative sources.
 
-        [Read the PDF](/uploads/first-moment-obstructions.pdf) · [Browse the LaTeX project](https://github.com/YSShtn/first-moment-obstructions) · [Back to Working notebook](/notes/working-notebook/)
+        [Read the PDF](/uploads/first-moment-obstructions.pdf) · [Back to Working notebook](/notes/working-notebook/)
     design:
       columns: '1'
 ---
