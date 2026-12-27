@@ -75,7 +75,7 @@ sections:
                 <time datetime="2026-10-14">2026.10.14</time>
                 <div>
                   <h3>Thresholds and Spread: First Moment Methods, Sunflowers and Beyond</h3>
-                  <p>Lecture notes based on Huy Tuan Pham's IMS–NUS lectures (from handwritten notes taken by Ying-Sien Wu) and Shachar Lovett's PCMI mini-course. Organised with AI assistance; I revised Chapters 1–5 by hand, and the December 2026 revision was again AI-assisted.</p>
+                  <p>Lecture notes based on Huy Tuan Pham's IMS–NUS lectures (from handwritten notes taken by Ying-Sian Wu) and Shachar Lovett's PCMI mini-course. Organised with AI assistance; I revised Chapters 1–5 by hand, and the December 2026 revision was again AI-assisted.</p>
                   <nav aria-label="Links for Thresholds and Spread">
                     <a href="/notes/first-moment-obstructions/">About the notes →</a>
                     <a href="/uploads/first-moment-obstructions.pdf">PDF ↓</a>
@@ -148,7 +148,6 @@ sections:
                   <h3>From sublinear expander graphs to cycle decompositions</h3>
                   <p>A presentation for NCTS after the PCMI Graduate Summer School, based on Matija Bucić's lecture on sublinear expanders.</p>
                   <nav aria-label="Links for From sublinear expander graphs to cycle decompositions">
-                    <a href="https://ncts.ntu.edu.tw/events_2_detail.php?nid=534">NCTS ↗</a>
                     <a href="/uploads/PCMI_talk.pdf">Slides ↓</a>
                     <a href="https://sites.google.com/princeton.edu/matija-bucic/home?authuser=0">Original notes ↗</a>
                   </nav>

@@ -32,7 +32,7 @@ sections:
 
         The notes draw on two lecture series:
 
-        - Huy Tuan Pham's lectures at *Innovations and Challenges in Extremal Combinatorics*, Institute for Mathematical Sciences, National University of Singapore, July 2026, written up from handwritten notes by **Ying-Sien Wu** and photographs of the board;
+        - Huy Tuan Pham's lectures at *Innovations and Challenges in Extremal Combinatorics*, Institute for Mathematical Sciences, National University of Singapore, July 2026, written up from handwritten notes by **Ying-Sian Wu** and photographs of the board;
         - Shachar Lovett's PCMI mini-course *From sunflowers to thresholds*, July 2025, which is the basis of the chapters on sunflowers and monotone circuits.
 
         The nine chapters are organised in four parts:

@@ -30,7 +30,7 @@ sections:
             <time datetime="2026-10-14">2026.10.14</time>
             <div>
               <h3><a href="/notes/first-moment-obstructions/">Thresholds and Spread: First Moment Methods, Sunflowers and Beyond</a></h3>
-              <p>Lecture notes on thresholds, the Park–Pham theorem, spread measures, sunflowers, monotone circuits, robust thresholds, and random Cayley graphs. Based on Huy Tuan Pham's IMS–NUS lectures (from handwritten notes taken by Ying-Sien Wu) and Shachar Lovett's PCMI mini-course.</p>
+              <p>Lecture notes on thresholds, the Park–Pham theorem, spread measures, sunflowers, monotone circuits, robust thresholds, and random Cayley graphs. Based on Huy Tuan Pham's IMS–NUS lectures (from handwritten notes taken by Ying-Sian Wu) and Shachar Lovett's PCMI mini-course.</p>
               <p><em>Organised with AI assistance; I revised Chapters 1–5 by hand, and the December 2026 revision was again AI-assisted (Claude, Codex, Gemini).</em></p>
               <nav aria-label="Links for Thresholds and Spread">
                 <a href="/notes/first-moment-obstructions/">About the notes →</a>
