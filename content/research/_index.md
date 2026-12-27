@@ -197,11 +197,11 @@ sections:
             </div>
           </article>
           <article>
-            <div class="tcs-work-meta"><span>2026</span><span>Accepted · Annals of Combinatorics</span></div>
+            <div class="tcs-work-meta"><span>2026</span><span>Annals of Combinatorics</span></div>
             <div class="tcs-work-entry">
               <h3>Combinatorial proofs of Petrie Pieri rule and Plethystic Pieri rule</h3>
               <p class="tcs-work-authors">Saintan Wu, Sen-Peng Eu, Kuo-Han Ku, and <strong>Yu-Sheng Shih</strong></p>
-              <div class="tcs-work-links"><a href="https://arxiv.org/abs/2509.16872">arXiv ↗</a></div>
+              <div class="tcs-work-links"><a href="https://doi.org/10.1007/s00026-026-00845-7">Journal ↗</a><a href="https://arxiv.org/abs/2509.16872">arXiv ↗</a></div>
               <details class="tcs-story-more">
                 <summary><span class="tcs-more-closed">Read more</span><span class="tcs-more-open">Show less</span></summary>
                 <p>Petrie symmetric functions interpolate between the elementary and the complete homogeneous symmetric functions. This paper gives purely combinatorial proofs of their Pieri-type rule, using orientations of graphs associated with Petrie matrices, and as an application a combinatorial proof of the plethystic Pieri rule.</p>
