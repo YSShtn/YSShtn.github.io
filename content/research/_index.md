@@ -12,7 +12,7 @@ sections:
             <h1>Research Interests and Projects</h1>
             <p>I have included some context for my recent work as well as a broader set of questions that I would be interested in discussing or pursuing.</p>
             <nav class="tcs-page-toc" aria-label="On this page">
-              <a href="#projects">Past projects</a>
+              <a href="#projects">Projects</a>
               <a href="#interests">Questions on my mind</a>
               <a href="#collaborations">Collaborative work</a>
             </nav>
@@ -34,11 +34,11 @@ sections:
   - block: markdown
     id: projects
     content:
-      title: "Past projects"
+      title: "Projects"
       text: |-
         <div class="tcs-work-index">
           <article>
-            <div class="tcs-work-meta"><span>2026</span><span>Under review</span><span>Graph streams</span></div>
+            <div class="tcs-work-meta"><span>2026</span><span>Preprint · revised&nbsp;Nov.&nbsp;2026</span><span>Graph streams</span></div>
             <div class="tcs-work-entry">
               <h3>Space Complexity Dichotomies for Subgraph Finding Problems in the Streaming Model</h3>
               <p class="tcs-work-authors"><strong>Yu-Sheng Shih</strong>, Meng-Tsung Tsai, Yen-Chu Tsai, and Ying-Sian Wu</p>
@@ -181,8 +181,21 @@ sections:
     content:
       title: "Other collaborative work"
       text: |-
-        <p class="tcs-collaboration-note">I was also involved in the following collaborative projects, though I was not one of the main contributors to either project.</p>
+        <p class="tcs-collaboration-note">I was also involved in the following collaborative projects, where my part was more limited. My role is described under each entry.</p>
         <div class="tcs-work-index tcs-work-index--compact">
+          <article>
+            <div class="tcs-work-meta"><span>2026</span><span>Preprint</span></div>
+            <div class="tcs-work-entry">
+              <h3>Detecting Tree 3-Spanners Is NP-complete</h3>
+              <p class="tcs-work-authors">Tzu-Ching Chan, Peng-Ting Lin, <strong>Yu-Sheng Shih</strong>, Meng-Tsung Tsai, and Ting-An Wu</p>
+              <div class="tcs-work-links"><a href="https://arxiv.org/abs/2612.37827">arXiv ↗</a></div>
+              <details class="tcs-story-more">
+                <summary><span class="tcs-more-closed">Read more</span><span class="tcs-more-open">Show less</span></summary>
+                <p>A tree <em>t</em>-spanner of a graph is a spanning tree in which the two endpoints of every edge of the graph are at distance at most <em>t</em>. Cai and Corneil (1995) showed that deciding whether a graph has one is in P for <em>t</em> = 1, 2 and NP-complete for <em>t</em> ≥ 4, and left the case <em>t</em> = 3 open. This paper proves that the remaining case is NP-complete, even on graphs of diameter at most 4.</p>
+                <p class="tcs-work-role">My role: the hardness proof was proposed by ChatGPT. My coauthors and I read and checked it together and wrote the paper.</p>
+              </details>
+            </div>
+          </article>
           <article>
             <div class="tcs-work-meta"><span>2026</span><span>Accepted · Annals of Combinatorics</span></div>
             <div class="tcs-work-entry">
