@@ -11,7 +11,7 @@ sections:
       text: |-
         <header class="tcs-page-head not-prose">
           <div class="tcs-page-head-copy">
-            <span class="tcs-section-kicker">Lecture notes · October 2026, revised December 2026</span>
+            <span class="tcs-section-kicker">Draft lecture notes · October 2026, revised December 2026</span>
             <h1>Thresholds and Spread</h1>
             <p>First moment methods, sunflowers and beyond: when does a random set contain a given structure, and why is the answer governed by first moment computations over covers?</p>
             <nav class="tcs-page-toc" aria-label="Downloads and source">
@@ -28,6 +28,8 @@ sections:
     content:
       title: "About the notes"
       text: |-
+        **These notes are a draft.** Chapters 1–5 have been revised by hand; the later chapters have not yet been fully revised.
+
         These notes are an introduction to thresholds of random structures, centred on the Kahn–Kalai conjecture, now the Park–Pham theorem: the threshold for a random set to contain a given structure is determined, up to a logarithmic factor, by first moment computations over covers. They give a complete proof of the theorem and explain how it is applied through spread measures.
 
         The notes draw on two lecture series:

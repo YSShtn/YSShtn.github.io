@@ -2316,6 +2316,7 @@ button:focus-visible {
 .tcs-concert-art img {
   width: 100%;
   height: 100%;
+  margin: 0;
   object-fit: cover;
   transition: transform 180ms ease;
 }

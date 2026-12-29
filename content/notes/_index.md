@@ -75,7 +75,7 @@ sections:
                 <time datetime="2026-10-14">2026.10.14</time>
                 <div>
                   <h3>Thresholds and Spread: First Moment Methods, Sunflowers and Beyond</h3>
-                  <p>Lecture notes based on Huy Tuan Pham's IMS–NUS lectures (from handwritten notes taken by Ying-Sian Wu) and Shachar Lovett's PCMI mini-course. Organised with AI assistance; I revised Chapters 1–5 by hand, and the December 2026 revision was again AI-assisted.</p>
+                  <p><strong>Draft:</strong> the later chapters have not yet been fully revised by hand. Lecture notes based on Huy Tuan Pham's IMS–NUS lectures (from handwritten notes taken by Ying-Sian Wu) and Shachar Lovett's PCMI mini-course. Organised with AI assistance; I revised Chapters 1–5 by hand, and the December 2026 revision was again AI-assisted.</p>
                   <nav aria-label="Links for Thresholds and Spread">
                     <a href="/notes/first-moment-obstructions/">About the notes →</a>
                     <a href="/uploads/first-moment-obstructions.pdf">PDF ↓</a>
