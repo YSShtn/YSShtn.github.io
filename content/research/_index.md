@@ -206,7 +206,7 @@ sections:
               <details class="tcs-story-more">
                 <summary><span class="tcs-more-closed">Read more</span><span class="tcs-more-open">Show less</span></summary>
                 <p>Petrie symmetric functions interpolate between the elementary and the complete homogeneous symmetric functions. This paper gives purely combinatorial proofs of their Pieri-type rule, using orientations of graphs associated with Petrie matrices, and as an application a combinatorial proof of the plethystic Pieri rule.</p>
-                <p class="tcs-work-role">My role: I took part in the group's discussions for a period and followed the progress of the project.</p>
+                <p class="tcs-work-role">My role: I took part in the group's discussions during part of the project.</p>
               </details>
             </div>
           </article>

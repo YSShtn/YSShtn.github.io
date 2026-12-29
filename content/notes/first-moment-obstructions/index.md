@@ -46,7 +46,7 @@ sections:
 
         The prerequisites are discrete probability and elementary graph theory. Appendix A collects the probabilistic and analytic tools used in the text, and Appendix B covers further results off the main line: the second Kahn–Kalai conjecture for copies of a graph, and algebraic proofs of sunflower bounds. Several recent results are taken from 2026 preprints; they are identified as preprints where they appear, and the main line does not depend on them.
 
-        **How the notes were prepared.** The material was organised and drafted with the help of AI tools (Claude and GPT). I then revised Chapters 1–5 by hand; later chapters have not yet been fully revised by hand. The December 2026 revision, which reworks the exposition and adds recent results, Appendix B and new figures, was made with further AI assistance (Claude, Codex and Gemini), as described in the preface. The notes have not been reviewed by the lecturers, and the cited papers remain the authoritative sources.
+        **How the notes were prepared.** The material was organised and drafted with the help of AI tools (Claude and GPT). I then revised Chapters 1–5 by hand; later chapters have not yet been fully revised by hand. The December 2026 revision, which reworks the exposition and adds recent results, Appendix B and new figures, was made with further AI assistance (Claude, Codex and Gemini), as described in the preface. The notes are unofficial: the lecturers have not reviewed or endorsed them, any errors are mine, and the cited papers remain the authoritative sources.
 
         [Read the PDF](/uploads/first-moment-obstructions.pdf) · [Back to Working notebook](/notes/working-notebook/)
     design:

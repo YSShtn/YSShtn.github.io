@@ -25,13 +25,13 @@ sections:
     content:
       title: "Notes"
       text: |-
+        <p class="tcs-notes-intro">The study notes are unofficial: the lecturers credited in each entry have not reviewed or endorsed them, and any errors are mine. AI tools were used; see each preface. If something of yours here should be changed or removed, please <a href="mailto:sammy00741@gmail.com">email me</a>.</p>
         <section class="tcs-talk-list" aria-label="Study notes in Working notebook">
           <article>
             <time datetime="2026-10-14">2026.10.14</time>
             <div>
               <h3><a href="/notes/first-moment-obstructions/">Thresholds and Spread: First Moment Methods, Sunflowers and Beyond</a></h3>
               <p><strong>Draft:</strong> the later chapters have not yet been fully revised by hand. Lecture notes on thresholds, the Park–Pham theorem, spread measures, sunflowers, monotone circuits, robust thresholds, and random Cayley graphs. Based on Huy Tuan Pham's IMS–NUS lectures (from handwritten notes taken by Ying-Sian Wu) and Shachar Lovett's PCMI mini-course.</p>
-              <p><em>Organised with AI assistance; I revised Chapters 1–5 by hand, and the December 2026 revision was again AI-assisted (Claude, Codex, Gemini).</em></p>
               <nav aria-label="Links for Thresholds and Spread">
                 <a href="/notes/first-moment-obstructions/">About the notes →</a>
                 <a href="/uploads/first-moment-obstructions.pdf">PDF ↓</a>
@@ -42,8 +42,7 @@ sections:
             <time datetime="2026-10-14">2026.10.14</time>
             <div>
               <h3><a href="/uploads/communication-complexity.pdf">Communication Complexity</a></h3>
-              <p>Lecture notes on two-party communication complexity: protocol trees and rectangles, nondeterminism, rank and the log-rank conjecture, randomized protocols, Yao's principle, discrepancy, direct sums, and the information-theoretic lower bound for set disjointness. Adapted from my notes for Hsueh-I Lu's course at National Taiwan University, Spring 2026.</p>
-              <p><em>Rewritten and expanded with AI assistance, as described in the preface; revised December 2026.</em></p>
+              <p>Lecture notes on two-party communication complexity: protocol trees and rectangles, nondeterminism, rank and the log-rank conjecture, randomized protocols, Yao's principle, discrepancy, direct sums, and the information-theoretic lower bound for set disjointness. Adapted from my notes for Hsueh-I Lu's course at National Taiwan University, Spring 2026; revised December 2026.</p>
               <nav aria-label="Links for Communication Complexity">
                 <a href="/uploads/communication-complexity.pdf">PDF ↓</a>
               </nav>

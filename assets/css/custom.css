@@ -1776,6 +1776,10 @@ button:focus-visible {
   margin-top: 1.35rem;
 }
 
+.tcs-notes-intro + .tcs-talk-list {
+  margin-top: 1.75rem;
+}
+
 .tcs-notes-intro,
 .tcs-resource-intro {
   max-width: 52rem;
