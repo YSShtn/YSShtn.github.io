@@ -1105,6 +1105,10 @@ button:focus-visible {
   line-height: 1.7;
 }
 
+.tcs-work-entry > .tcs-work-result {
+  font-size: 1rem;
+}
+
 .tcs-work-entry a {
   color: var(--tcs-accent);
   font-family: var(--tcs-mono);

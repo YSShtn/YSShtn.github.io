@@ -42,6 +42,7 @@ sections:
             <div class="tcs-work-entry">
               <h3>Space Complexity Dichotomies for Subgraph Finding Problems in the Streaming Model</h3>
               <p class="tcs-work-authors"><strong>Yu-Sheng Shih</strong>, Meng-Tsung Tsai, Yen-Chu Tsai, and Ying-Sian Wu</p>
+              <p class="tcs-work-result">For fixed patterns <em>H</em> on at least three vertices, we determine which can be found with Õ(1) passes and <em>n</em><sup>2−Ω(1)</sup> space: as a subgraph, exactly the bipartite <em>H</em>; as an induced subgraph, only <em>P</em><sub>3</sub>, <em>P</em><sub>4</sub>, and co-<em>P</em><sub>3</sub>. We also prove dichotomies for oriented graphs.</p>
               <div class="tcs-work-links"><a href="https://arxiv.org/abs/2602.08002">arXiv ↗</a></div>
               <details class="tcs-story-more">
                 <summary><span class="tcs-more-closed">Read more</span><span class="tcs-more-open">Show less</span></summary>
